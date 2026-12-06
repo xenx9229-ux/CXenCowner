@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon plus dengan segitiga di keempat ujungnya -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,7h2v4h4v2h-4v4h-2v-4H7v-2h4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,1L16,6L8,6Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,23L8,18L16,18Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M1,12L6,8L6,16Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M23,12L18,8L18,16Z" />
+</vector>
